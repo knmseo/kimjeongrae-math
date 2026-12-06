@@ -232,7 +232,7 @@ html:has(> body.p-index),body.p-index{overflow-x:clip}
 .kc-left{align-items:flex-start;padding-left:6%}
 .kc-right{align-items:flex-end;text-align:left}
 .kc-right .kc-h,.kc-right .kc-small{width:min(640px,100%)}
-.kc-right+.kc-left{margin-top:-140px;padding-top:0}
+@media (min-width: 1100px){.kc-right+.kc-left{margin-top:-140px;padding-top:0}}
 .kc-left+.kc-care{padding-top:24px}
 .kc-clip-wrap{position:relative;display:flex;align-items:center;width:100%;gap:0}
 .kc-clip-wrap .kc-h{position:relative;z-index:1}

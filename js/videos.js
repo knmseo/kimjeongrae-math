@@ -14,7 +14,7 @@ class Component extends DCLogic {
       ['g1', '고1 A반', '인수분해 심화', '11.13 (목)', '49:58'],
       ['g2', '고2 A반', '로그의 성질 정리', '11.13 (목)', '44:16']
     ];
-    const TH = { g1: 'url(https://i.ytimg.com/vi/a3bfpjYywLM/hqdefault.jpg) center / cover', g2: 'url(https://i.ytimg.com/vi/a3bfpjYywLM/hqdefault.jpg) center / cover', g3: 'url(https://i.ytimg.com/vi/a3bfpjYywLM/hqdefault.jpg) center / cover' };
+    const TH = { g1: 'url(https://i.ytimg.com/vi/dfueELtutM8/hqdefault.jpg) center / cover', g2: 'url(https://i.ytimg.com/vi/dfueELtutM8/hqdefault.jpg) center / cover', g3: 'url(https://i.ytimg.com/vi/dfueELtutM8/hqdefault.jpg) center / cover' };
     const f = this.state.f;
     const mk = (key) => V.filter((v) => key === 'all' || v[0] === key).map(([g, cls, title, date, len]) => ({ cls, title, date, len, thumb: TH[g], play: (e) => { e.preventDefault(); if (!window.JoAuth.user()) { window.JoAuth.open('영상은 수강생만 볼 수 있어요.'); return; } this.setState({ open: { title, cls, date } }); } }));
     const list = mk(f);

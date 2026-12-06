@@ -6,10 +6,10 @@
 <title>강의 영상 · 김정래 수학</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+KR:wght@400;500;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css?v=1">
-<script defer src="js/site.js?v=1"></script>
-<script defer src="js/runtime.js?v=1"></script>
-<script defer src="js/videos.js?v=1"></script>
+<link rel="stylesheet" href="css/style.css?v=2">
+<script defer src="js/site.js?v=2"></script>
+<script defer src="js/runtime.js?v=2"></script>
+<script defer src="js/videos.js?v=2"></script>
 </head>
 <body>
 <div id="app"></div>
@@ -32,7 +32,7 @@
 <template data-sc="for" list="{{ panels }}" as="pn" hint-placeholder-count="4">
 <div aria-hidden="{{ pn.hidden }}" style="flex: 0 0 100%; min-width: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 20px; align-content: start">
 <template data-sc="for" list="{{ pn.list }}" as="v" hint-placeholder-count="9">
-<a href="https://www.youtube.com/watch?v=a3bfpjYywLM" onClick="{{ v.play }}" style="display: flex; flex-direction: column; gap: 12px; color: var(--ink)">
+<a href="https://www.youtube.com/watch?v=dfueELtutM8" onClick="{{ v.play }}" style="display: flex; flex-direction: column; gap: 12px; color: var(--ink)">
 <div style="position: relative; aspect-ratio: 16 / 9; border-radius: 16px; background: {{ v.thumb }}; display: flex; align-items: center; justify-content: center">
 <span style="width: 48px; height: 48px; border-radius: 24px; background: var(--white-a92); display: flex; align-items: center; justify-content: center"><template data-sc="if" value="{{ auth.in }}"><svg width="18" height="18" viewBox="0 0 24 24" fill="#0A0A0B" aria-hidden="true"><path d="M8 5.5v13l10-6.5z"/></svg></template><template data-sc="if" value="{{ auth.out }}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0A0A0B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg></template></span>
 <span class="num" style="position: absolute; right: 10px; bottom: 10px; background: var(--ink-a75); color: var(--bg); font-size: 12px; padding: 3px 8px; border-radius: 6px">{{ v.len }}</span>
@@ -62,7 +62,7 @@
 <template data-sc="if" value="{{ isOpen }}" hint-placeholder-val="{{ false }}">
 <div role="dialog" aria-modal="true" aria-label="수업 영상" onClick="{{ close }}" style="position: fixed; inset: 0; z-index: 50; background: var(--ink-a72); display: flex; align-items: center; justify-content: center; padding: 24px; box-sizing: border-box; animation: rise .3s cubic-bezier(.2,.7,.2,1) both">
 <div onClick="{{ stop }}" style="width: min(960px, 100%); background: var(--ink); border-radius: 20px; overflow: hidden; box-shadow: 0 24px 80px var(--black-a40)">
-<div style="position: relative; aspect-ratio: 16 / 9; background: var(--black)"><iframe src="https://www.youtube-nocookie.com/embed/a3bfpjYywLM?autoplay=1&rel=0" title="수업 영상" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen style="position: absolute; inset: 0; width: 100%; height: 100%; border: 0"></iframe></div>
+<div style="position: relative; aspect-ratio: 16 / 9; background: var(--black)"><iframe src="https://www.youtube-nocookie.com/embed/dfueELtutM8?autoplay=1&rel=0" title="수업 영상" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen style="position: absolute; inset: 0; width: 100%; height: 100%; border: 0"></iframe></div>
 <div style="display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 16px 20px; color: var(--bg)"><span style="display: flex; flex-direction: column; gap: 2px"><strong style="font-size: 16px">{{ openTitle }}</strong><span class="num" style="font-size: 13px; color: var(--faint)">{{ openMeta }} · 예시 영상</span></span><button type="button" onClick="{{ close }}" style="min-height: 44px; padding: 0 18px; border: 0; border-radius: 999px; background: var(--bg); color: var(--ink); font: inherit; font-size: 14px; font-weight: 600; cursor: pointer">닫기</button></div>
 </div>
 </div>

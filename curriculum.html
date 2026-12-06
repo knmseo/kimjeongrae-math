@@ -6,10 +6,10 @@
 <title>커리큘럼 · 김정래 수학</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+KR:wght@400;500;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css?v=2">
-<script defer src="js/site.js?v=2"></script>
-<script defer src="js/runtime.js?v=2"></script>
-<script defer src="js/curriculum.js?v=2"></script>
+<link rel="stylesheet" href="css/style.css?v=3">
+<script defer src="js/site.js?v=3"></script>
+<script defer src="js/runtime.js?v=3"></script>
+<script defer src="js/curriculum.js?v=3"></script>
 </head>
 <body>
 <div id="app"></div>
@@ -19,11 +19,11 @@
 <main class="enter"><section style="max-width: 1200px; margin: 0 auto; box-sizing: border-box; padding: 72px 32px 56px; display: flex; flex-direction: column; gap: 14px">
 <span style="font-size: 14px; font-weight: 700; color: var(--acc)">커리큘럼</span>
 <h1 style="font-size: clamp(40px, 5vw, 60px); line-height: 1.1; font-weight: 800; letter-spacing: -0.045em">방학엔 앞서가고, 학기 중엔 지킵니다</h1>
-<p style="font-size: 18px; line-height: 1.7; color: var(--mute); max-width: 620px">학년마다 1년을 네 구간으로 나눠 가르칩니다. 학년을 골라 순서를 확인하세요.</p>
+<p style="font-size: 18px; line-height: 1.7; color: var(--mute); max-width: 620px">예비 고2 기준, 1년을 네 구간으로 나눠 가르칩니다. 정규반과 특강을 골라 순서를 확인하세요.</p>
 </section><section id="curriculum" style="background: var(--panel-2)">
 <div style="width: 100%; max-width: 1200px; margin: 0 auto; box-sizing: border-box; padding: 104px 32px; display: flex; flex-direction: column; gap: 40px">
 <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 24px">
-<h2 style="font-size: clamp(28px, 3.4vw, 40px); line-height: 1.15; font-weight: 800">학년별 1년 로드맵</h2>
+<h2 style="font-size: clamp(28px, 3.4vw, 40px); line-height: 1.15; font-weight: 800">예비 고2 1년 로드맵</h2>
 <div role="tablist" aria-label="학년 선택" style="display: flex; gap: 4px; background: var(--panel); border-radius: 999px; padding: 4px">
 <template data-sc="for" list="{{ grades }}" as="g" hint-placeholder-count="3">
 <button type="button" role="tab" aria-selected="{{ g.on }}" onClick="{{ g.pick }}" style="{{ g.style }}">{{ g.label }}</button>
@@ -59,7 +59,7 @@
 </div>
 </section>
 <section style="max-width: 1200px; margin: 0 auto; box-sizing: border-box; padding: 104px 32px; display: flex; flex-direction: column; gap: 40px">
-<h2 style="font-size: clamp(28px, 3.4vw, 40px); font-weight: 800">수업 한 번은 이렇게 흘러갑니다</h2>
+<h2 style="font-size: clamp(28px, 3.4vw, 40px); font-weight: 800">하루는 이렇게 흘러갑니다</h2>
 <ol class="stagger" style="list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px">
 <template data-sc="for" list="{{ steps }}" as="st" hint-placeholder-count="4">
 <li style="background: var(--panel-2); border-radius: 20px; padding: 28px; display: flex; flex-direction: column; gap: 12px">
@@ -74,9 +74,9 @@
 <section style="max-width: 1200px; margin: 0 auto; box-sizing: border-box; padding: 0 32px 104px; display: flex; flex-wrap: wrap; gap: 48px">
 <div style="flex: 1 1 300px; display: flex; flex-direction: column; gap: 12px"><h2 style="font-size: clamp(28px, 3.4vw, 40px); font-weight: 800">교재</h2><p style="font-size: 16px; line-height: 1.7; color: var(--mute)">학년과 반에 따라 다릅니다. 상담 때 함께 정합니다.</p></div>
 <div style="flex: 2 1 560px; display: flex; flex-direction: column">
-<div style="display: flex; justify-content: space-between; gap: 16px; padding: 20px 0; border-top: 1px solid var(--line); font-size: 17px"><span>[개념서 — 선생님 확인 후 작성]</span><span style="color: var(--mute)">전 학년</span></div>
-<div style="display: flex; justify-content: space-between; gap: 16px; padding: 20px 0; border-top: 1px solid var(--line); font-size: 17px"><span>[유형 문제집 — 선생님 확인 후 작성]</span><span style="color: var(--mute)">고1 · 고2</span></div>
-<div style="display: flex; justify-content: space-between; gap: 16px; padding: 20px 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); font-size: 17px"><span>자체 단원평가지</span><span style="color: var(--mute)">매 수업</span></div>
+<div style="display: flex; justify-content: space-between; gap: 16px; padding: 20px 0; border-top: 1px solid var(--line); font-size: 17px"><span>수업용 교재</span><span style="color: var(--mute)">수업 시간</span></div>
+<div style="display: flex; justify-content: space-between; gap: 16px; padding: 20px 0; border-top: 1px solid var(--line); font-size: 17px"><span>과제용 교재</span><span style="color: var(--mute)">수업당 100문제 이상 (방학 40문제)</span></div>
+<div style="display: flex; justify-content: space-between; gap: 16px; padding: 20px 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); font-size: 17px"><span>오전 클리닉 시험지</span><span style="color: var(--mute)">하루 20문항</span></div>
 </div>
 </section>
 

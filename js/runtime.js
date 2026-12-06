@@ -116,7 +116,7 @@
           if (!st.id.trim() || !st.pw) { set({ err: '아이디와 비밀번호를 입력해 주세요.' }); return; }
           set({ loading: true, err: '' });
           setTimeout(() => {
-            if (st.id.trim() === 'student' && st.pw === '1234') { save({ name: '박지호', cls: '고2 A반' }); set({ loading: false, modal: false, id: '', pw: '' }); }
+            if (st.id.trim() === 'student' && st.pw === '1234') { save({ name: '박지호', cls: 'HYPER 정규반' }); set({ loading: false, modal: false, id: '', pw: '' }); }
             else set({ loading: false, err: '아이디 또는 비밀번호가 맞지 않아요. 체험용 계정은 student / 1234 입니다.' });
           }, 700);
         }

@@ -235,15 +235,15 @@ html:has(> body.p-index),body.p-index{overflow-x:clip}
 .kc-right{align-items:flex-end;text-align:left}
 .kc-right .kc-h,.kc-right .kc-small{width:min(640px,100%)}
 .kc-right .kc-mark{right:min(660px,100%)}
-.kc-clip-wrap{position:relative;display:flex;align-items:center;width:100%}
+.kc-clip-wrap{position:relative;display:flex;align-items:center;width:100%;gap:0}
 .kc-clip-wrap .kc-h{position:relative;z-index:1}
-.kc-cap{align-self:flex-start;margin-left:min(28%,320px)}
+.kc-cap{align-self:flex-start;margin-top:20px}
 
 /* 모서리 핸들이 있는 '집어 낸' 카드 */
 .kc-clip{position:relative;margin:0;outline:1.5px solid var(--acc)!important;outline-offset:0!important}
 .kc-hd{position:absolute;width:12px;height:12px;background:var(--acc);z-index:2}
 .kc-hd:nth-child(1){left:-7px;top:-7px}.kc-hd:nth-child(2){right:-7px;top:-7px}.kc-hd:nth-child(3){left:-7px;bottom:-7px}.kc-hd:nth-child(4){right:-7px;bottom:-7px}
-.kc-clip-wrap .kc-clip{position:absolute;left:min(46%,560px);top:50%;transform:translateY(-50%) rotate(-1.5deg);width:min(440px,48%);z-index:2}
+.kc-clip-wrap .kc-clip{flex:0 1 440px;min-width:300px;margin-left:-4%;transform:rotate(-1.5deg);z-index:2}
 .kc-sheet{background:var(--paper);color:var(--ink);padding:20px 22px 18px}
 .kc-sheet-top{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding-bottom:10px;border-bottom:1.5px solid var(--ink);font-size:14px}
 .kc-sheet-top span{color:var(--mute);font-size:12px}
@@ -299,7 +299,7 @@ html:has(> body.p-index),body.p-index{overflow-x:clip}
  .kc-right{align-items:flex-start}
  .kc-right .kc-mark{right:0}
  .kc-clip-wrap{flex-direction:column;align-items:stretch;gap:0}
- .kc-clip-wrap .kc-clip{position:relative;left:auto;top:auto;transform:rotate(-1.5deg);width:auto;margin:20px 8px 0}
+ .kc-clip-wrap .kc-clip{flex:none;min-width:0;transform:rotate(-1.5deg);width:auto;margin:20px 8px 0}
  .kc-cap{margin-left:0;margin-top:28px}
  .kc .kc-small{font-size:16px!important}
  .kc-care,.kc-reviews,.kc-notice,.kc-teacher{padding:56px 0 64px;gap:28px}

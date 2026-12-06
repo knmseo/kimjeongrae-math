@@ -222,17 +222,19 @@ html:has(> body.p-index),body.p-index{overflow-x:clip}
 .kc-pager button:focus-visible{outline:2px solid var(--acc)!important}
 
 /* 히어로 */
-.kc-hero{min-height:calc(100vh - 72px);display:flex;flex-direction:column;justify-content:space-between;gap:56px;padding:88px 0 72px;box-sizing:border-box}
+.kc-hero{min-height:min(calc(100vh - 72px),660px);display:flex;flex-direction:column;justify-content:space-between;gap:40px;padding:64px 0 48px;box-sizing:border-box}
 .kc-hero .kc-big{font-size:clamp(44px,6.4vw,104px);text-indent:38%;line-height:1.04!important}
 .kc-hero-foot{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:28px}
 
-/* ①②③ 줄 */
-.kc-row{padding:96px 0 120px;display:flex;flex-direction:column;gap:24px}
-.kc-row .kc-h{font-size:clamp(56px,9vw,148px)}
-.kc-row .kc-left{align-items:flex-start;padding-left:6%}
-.kc-left .kc-right{align-items:flex-end;text-align:left}
+/* 왼쪽 · 오른쪽으로 엇갈리는 문장 줄 */
+.kc-row{padding:40px 0 48px;display:flex;flex-direction:column;gap:18px}
+.kc-row .kc-h{font-size:clamp(52px,8vw,124px)}
+.kc-left{align-items:flex-start;padding-left:6%}
+.kc-right{align-items:flex-end;text-align:left}
 .kc-right .kc-h,.kc-right .kc-small{width:min(640px,100%)}
-.kc-right .kc-clip-wrap{position:relative;display:flex;align-items:center;width:100%;gap:0}
+.kc-right+.kc-left{margin-top:-140px;padding-top:0}
+.kc-left+.kc-care{padding-top:24px}
+.kc-clip-wrap{position:relative;display:flex;align-items:center;width:100%;gap:0}
 .kc-clip-wrap .kc-h{position:relative;z-index:1}
 .kc-cap{align-self:flex-start;margin-top:20px}
 
@@ -253,24 +255,24 @@ html:has(> body.p-index),body.p-index{overflow-x:clip}
 .kc-tag{position:absolute;right:-14px;bottom:-30px;background:var(--acc);color:var(--on-acc);font-size:14px;font-weight:700;padding:6px 10px;outline:none!important;z-index:3;transform:rotate(1.5deg)}
 
 /* 학습 관리 */
-.kc-care,.kc-reviews,.kc-notice{padding:96px 0 120px;display:flex;flex-direction:column;gap:48px}
-.kc-h2{font-size:clamp(44px,6vw,96px)}
-.kc-list{display:flex;flex-direction:column;border-top:1px solid var(--on-blue-line)}
-.kc-item{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr) minmax(0,0.8fr);gap:32px;padding:30px 0;border-bottom:1px solid var(--on-blue-line);align-items:baseline}
+.kc-care,.kc-reviews,.kc-notice{padding:64px 0 64px;display:flex;flex-direction:column;gap:32px}
+.kc-h2{font-size:clamp(40px,5vw,80px)}
+.kc-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:48px;border-top:1px solid var(--on-blue-line)}
+.kc-item{display:flex;flex-direction:column;gap:10px;padding:26px 0;border-bottom:1px solid var(--on-blue-line)}
 .kc-item h3{font-family:var(--f-display);font-weight:900;font-synthesis:none;font-size:clamp(24px,2.4vw,34px);letter-spacing:-0.01em;margin:0}
-.kc-item p{font-size:17px;line-height:1.7;color:var(--on-blue-2)}
-.kc-item span{justify-self:end;font-size:15px;font-weight:600;color:var(--on-blue)}
+.kc-item p{font-size:16px;line-height:1.65;color:var(--on-blue-2)}
+.kc-item span{font-size:14px;font-weight:600;color:var(--on-blue)}
 
 /* 선생님 */
-.kc-teacher{padding:96px 0 120px;display:grid;grid-template-columns:minmax(0,0.75fr) minmax(0,1.25fr);gap:clamp(40px,6vw,96px);align-items:center}
-.kc-photo{background:var(--paper);display:flex;justify-content:center;align-items:flex-end;padding:36px 36px 0;transform:rotate(1deg);max-width:420px}
-.kc-photo img{display:block;width:100%;max-width:300px;height:auto}
+.kc-teacher{padding:56px 0 56px;display:grid;grid-template-columns:minmax(0,0.75fr) minmax(0,1.25fr);gap:clamp(40px,6vw,96px);align-items:center}
+.kc-photo{background:var(--paper);display:flex;justify-content:center;align-items:flex-end;padding:28px 28px 0;transform:rotate(1deg);max-width:340px}
+.kc-photo img{display:block;width:100%;max-width:240px;height:auto}
 .kc-teacher-text{display:flex;flex-direction:column;gap:22px}
 .kc-teacher-text p{font-size:clamp(17px,1.5vw,20px);line-height:1.75;color:var(--on-blue-2);max-width:620px}
 
 /* 후기 */
 .kc-rgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
-.kc-rgrid figure{margin:0;outline:none!important;background:var(--on-blue-fill);border-radius:20px;padding:32px 28px 26px;display:flex;flex-direction:column;gap:24px;min-height:220px;box-sizing:border-box}
+.kc-rgrid figure{margin:0;outline:none!important;background:var(--on-blue-fill);border-radius:20px;padding:26px 24px 22px;display:flex;flex-direction:column;gap:16px;min-height:170px;box-sizing:border-box}
 .kc-rgrid blockquote{margin:0;font-size:19px;line-height:1.6;flex:1}
 .kc-rgrid blockquote::before{content:"“";display:block;font-family:var(--f-display);font-size:72px;line-height:.7;color:var(--on-blue-3)}
 .kc-rgrid figcaption{outline:none!important;font-size:14px;color:var(--on-blue-2)}
@@ -279,32 +281,36 @@ html:has(> body.p-index),body.p-index{overflow-x:clip}
 .kc-notice{flex-direction:row;flex-wrap:wrap}
 .kc-nhead{flex:1 1 300px;display:flex;flex-direction:column;gap:16px}
 .kc-nlist{flex:2 1 560px;display:flex;flex-direction:column}
-.kc-nlist a{display:flex;justify-content:space-between;gap:16px;padding:22px 0;border-top:1px solid var(--on-blue-line);color:var(--on-blue);font-size:18px;outline:none!important;transition:color .2s}
+.kc-nlist a{display:flex;justify-content:space-between;gap:16px;padding:18px 0;border-top:1px solid var(--on-blue-line);color:var(--on-blue);font-size:18px;outline:none!important;transition:color .2s}
 .kc-nlist a:hover{text-decoration:underline;text-underline-offset:4px}
 .kc-nlist .num{color:var(--on-blue-2);font-size:15px;flex-shrink:0}
 
 @media (max-width: 900px){
  .kc-pager{display:none}
- .kc-hero{min-height:0;padding:48px 0 48px;gap:36px}
+ .kc-hero{min-height:0;padding:36px 0 36px;gap:28px}
  .kc-hero .kc-big{font-size:clamp(34px,10vw,48px)!important;text-indent:22%}
- .kc-row{padding:56px 0 64px;gap:18px}
- .kc-row  .kc .kc-row .kc-h{font-size:clamp(48px,15vw,72px)!important}
+ .kc-row{padding:28px 0 32px;gap:14px}
+ .kc .kc-row .kc-h{font-size:clamp(48px,15vw,72px)!important}
  .kc .kc-h2{font-size:clamp(40px,12vw,60px)!important}
  .kc-left{padding-left:0}
- .kc-left  .kc-right{align-items:flex-start}
- .kc-right  .kc-clip-wrap{flex-direction:column;align-items:stretch;gap:0}
+ .kc-right{align-items:flex-end}
+ .kc-right .kc-h,.kc-right .kc-small{width:auto}
+ .kc-right+.kc-left{margin-top:0}
+ .kc-clip-wrap{flex-direction:column;align-items:stretch;gap:0}
  .kc-clip-wrap .kc-clip{flex:none;min-width:0;transform:rotate(-1.5deg);width:auto;margin:20px 8px 0}
  .kc-cap{margin-left:0;margin-top:28px}
  .kc .kc-small{font-size:16px!important}
- .kc-care,.kc-reviews,.kc-notice,.kc-teacher{padding:56px 0 64px;gap:28px}
- .kc-item{grid-template-columns:1fr;gap:8px;padding:22px 0}
- .kc-item span{justify-self:start}
+ .kc-care,.kc-reviews,.kc-notice,.kc-teacher{padding:40px 0 40px;gap:20px}
+ .kc-list{grid-template-columns:1fr}
+ .kc-item{padding:18px 0;gap:6px}
  .kc-item p{font-size:15px!important}
  .kc-teacher{grid-template-columns:1fr}
- .kc-photo{max-width:none;padding:24px 24px 0;margin:0 8px}
- .kc-photo img{max-width:220px}
+ .kc-photo{max-width:none;padding:18px 18px 0;margin:0 8px;justify-self:start;width:62%}
+ .kc-photo img{max-width:180px}
  .kc-rgrid{grid-template-columns:1fr}
- .kc-rgrid figure{min-height:0}
+ .kc-rgrid figure{min-height:0;padding:20px;gap:10px}
+ .kc-rgrid blockquote::before{font-size:48px}
+ .kc-rgrid{gap:10px}
 }
 
 /* ===== 타임라인 시스템 (YEHAN 커리큘럼 '타임라인' 기반): 커리큘럼 · 시간표 =====

@@ -6,76 +6,80 @@
 <title>김정래 수학</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+KR:wght@400;500;700;800&display=swap" rel="stylesheet">
-<link href="https://fonts.googleapis.com/css2?family=STIX+Two+Text:ital,wght@0,700;1,700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css?v=4">
-<script defer src="js/site.js?v=4"></script>
-<script defer src="js/runtime.js?v=4"></script>
-<script defer src="js/index.js?v=4"></script>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@125,900&family=Black+Han+Sans&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css?v=5">
+<script defer src="js/site.js?v=5"></script>
+<script defer src="js/runtime.js?v=5"></script>
+<script defer src="js/index.js?v=5"></script>
 </head>
 <body class="p-index">
 <div id="app"></div>
 <template id="tpl">
 
-<header class="jn"><div class="jn-in"><a class="jn-logo" href="index.html">김정래 수학</a><nav class="jn-links" aria-label="주 메뉴"><a href="curriculum.html">커리큘럼</a><a href="schedule.html">시간표</a><a href="videos.html">강의 영상</a><a href="qna.html">질의응답</a><a href="notice.html">공지</a><a href="about.html">소개</a></nav><div class="jn-right"><template data-sc="if" value="{{ auth.out }}"><button type="button" onClick="{{ auth.open }}" style="min-height: 38px; padding: 0 14px; border: 1px solid var(--line-2); border-radius: 999px; background: var(--bg); color: var(--ink); font: inherit; font-size: 14px; font-weight: 600; cursor: pointer">로그인</button></template><template data-sc="if" value="{{ auth.in }}"><span style="display: inline-flex; align-items: center; gap: 8px; min-height: 38px; padding: 0 4px 0 8px; border-radius: 999px; background: var(--panel); font-size: 14px"><span aria-hidden="true" style="width: 22px; height: 22px; border-radius: 11px; background: var(--acc); color: var(--on-acc); display: inline-flex; align-items: center; justify-content: center; font-size: 11px; font-weight: 700">박</span><strong data-name style="font-weight: 600">{{ auth.name }}</strong><button type="button" onClick="{{ auth.logout }}" style="min-height: 32px; padding: 0 12px; border: 0; border-radius: 999px; background: var(--bg); color: var(--mute); font: inherit; font-size: 13px; cursor: pointer">로그아웃</button></span></template><a class="jn-cta" href="apply.html">수강 신청</a><details class="jn-m"><summary aria-label="메뉴 열기" style="color: var(--ink)"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></summary><nav class="jn-panel" aria-label="모바일 메뉴"><a href="curriculum.html">커리큘럼</a><a href="schedule.html">시간표</a><a href="videos.html">강의 영상</a><a href="qna.html">질의응답</a><a href="notice.html">공지</a><a href="about.html">소개</a><a class="jn-cta" href="apply.html">수강 신청</a></nav></details></div></div></header>
-<main class="enter">
-<section class="kh">
-<div class="kh-in">
-<div class="kh-text">
-<h1 class="kh-h1"><span>학생을 이해하는 것에서</span> <span>수업은 시작됩니다.</span></h1>
-<div class="kh-sub">
-<svg class="kh-arrow" viewBox="0 0 60 72" aria-hidden="true"><path d="M18 0h24v38h18L30 72 0 38h18z"/></svg>
-<p>매일 아침 20문항 클리닉으로<br>어디서 막히는지 먼저 확인합니다.<br>수업은 거기서 시작합니다.</p>
+<header class="jn"><div class="jn-in"><a class="jn-logo" href="index.html">김정래 수학</a><nav class="jn-links" aria-label="주 메뉴"><a href="curriculum.html">커리큘럼</a><a href="schedule.html">시간표</a><a href="videos.html">강의 영상</a><a href="qna.html">질의응답</a><a href="notice.html">공지</a><a href="about.html">소개</a></nav><div class="jn-right"><template data-sc="if" value="{{ auth.out }}"><button type="button" onClick="{{ auth.open }}" style="min-height: 38px; padding: 0 14px; border: 1px solid var(--line-2); border-radius: 999px; background: var(--bg); color: var(--ink); font: inherit; font-size: 14px; font-weight: 600; cursor: pointer">로그인</button></template><template data-sc="if" value="{{ auth.in }}"><span style="display: inline-flex; align-items: center; gap: 8px; min-height: 38px; padding: 0 4px 0 8px; border-radius: 999px; background: var(--panel); font-size: 14px"><span aria-hidden="true" style="width: 22px; height: 22px; border-radius: 11px; background: var(--acc); color: var(--on-acc); display: inline-flex; align-items: center; justify-content: center; font-size: 11px; font-weight: 700">박</span><strong data-name style="font-weight: 600">{{ auth.name }}</strong><button type="button" onClick="{{ auth.logout }}" style="min-height: 32px; padding: 0 12px; border: 0; border-radius: 999px; background: var(--bg); color: var(--mute); font: inherit; font-size: 13px; cursor: pointer">로그아웃</button></span></template><a class="jn-cta" href="apply.html">수강 신청</a><details class="jn-m"><summary aria-label="메뉴 열기" style="color: var(--on-blue); background: var(--white-a12)"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></summary><nav class="jn-panel" aria-label="모바일 메뉴"><a href="curriculum.html">커리큘럼</a><a href="schedule.html">시간표</a><a href="videos.html">강의 영상</a><a href="qna.html">질의응답</a><a href="notice.html">공지</a><a href="about.html">소개</a><a class="jn-cta" href="apply.html">수강 신청</a></nav></details></div></div></header>
+<main class="kc">
+<nav class="kc-pager" aria-label="섹션 이동"><template data-sc="for" list="{{ secs }}" as="d"><button type="button" aria-label="{{ d.label }}" aria-current="{{ d.cur }}" onClick="{{ d.go }}"></button></template></nav>
+
+<section class="kc-hero" data-sec id="top">
+<p class="kc-small">서울대학교 수학교육과<br>THE 다원수학 목동관 부원장</p>
+<h1 class="kc-big">학생을 이해하는 것에서 수업은 시작됩니다.</h1>
+<div class="kc-hero-foot">
+<p class="kc-small">매일 아침 20문항 클리닉으로<br>어디서 막히는지 먼저 확인합니다.</p>
+<div class="kc-act"><a class="kc-cta" href="apply.html">겨울방학 수업 상담 신청</a><a class="kc-link" href="schedule.html">시간표 보기 →</a></div>
 </div>
-<div class="kh-act"><a class="kh-cta" href="apply.html">겨울방학 수업 상담 신청</a><a class="kh-link" href="schedule.html">시간표 보기 →</a></div>
-</div>
-<div class="kh-pile" data-pile aria-hidden="true">
-<template data-sc="for" list="{{ pile }}" as="g"><span class="kh-g" style="{{ g.style }}">{{ g.t }}</span></template>
-</div>
-</div>
-<ul class="kh-strip">
-<li><h2>매년 수능을 직접 치릅니다</h2><p>한 번이라도 틀리면 그만두겠다고<br>학생들에게 말합니다.</p></li>
-<li><h2>아침마다 20문항</h2><p>두 달이면 40회, 800문항.<br>문항 순서는 직접 짭니다.</p></li>
-<li><h2>과제는 끝까지</h2><p>다 풀 때까지 남습니다.<br>풀이를 설명하지 못하면 통과하지 않습니다.</p></li>
-</ul>
 </section>
 
-<section class="kp">
-<div class="kp-in">
-<figure class="kp-photo"><img src="images/teacher.png" alt="김정래 선생님"></figure>
-<div class="kp-text">
-<h2>8년 동안 고등 수학을 가르쳤습니다</h2>
-<p>서울대학교 수학교육과를 졸업했고, 지금은 THE 다원수학 목동관 부원장입니다. 최근 3년은 가장 큰 반을 맡았고, 수학Ⅱ 수업으로 이름이 알려졌습니다.</p>
+<section class="kc-row kc-left" data-sec id="clinic">
+<span class="kc-mark" aria-hidden="true">①</span>
+<div class="kc-clip-wrap">
+<h2 class="kc-big kc-h">매일 아침<br>20문항</h2>
+<figure class="kc-clip" aria-label="오전 클리닉 시험지 예시">
+<span class="kc-hd" aria-hidden="true"></span><span class="kc-hd" aria-hidden="true"></span><span class="kc-hd" aria-hidden="true"></span><span class="kc-hd" aria-hidden="true"></span>
+<div class="kc-sheet">
+<div class="kc-sheet-top"><strong>오전 클리닉 시험지</strong><span>12월 3주 · 화</span></div>
+<ol><template data-sc="for" list="{{ sheet }}" as="q"><li class="{{ q.cls }}"><span class="num">{{ q.n }}</span><span>{{ q.t }}</span><span class="kc-pen" aria-label="{{ q.mlabel }}">{{ q.m }}</span></li></template></ol>
+</div>
+<figcaption class="kc-tag">5 · 13 · 18번 다시</figcaption>
+</figure>
+</div>
+<p class="kc-small kc-cap">두 달이면 40회, 800문항.<br>문항 순서는 선생님이 직접 짭니다.</p>
+</section>
+
+<section class="kc-row kc-right" data-sec id="csat">
+<span class="kc-mark" aria-hidden="true">②</span>
+<h2 class="kc-big kc-h">매년 수능을<br>직접 봅니다</h2>
+<p class="kc-small">한 번이라도 틀리면 그만두겠다고<br>학생들에게 말합니다.</p>
+</section>
+
+<section class="kc-row kc-left" data-sec id="homework">
+<span class="kc-mark" aria-hidden="true">③</span>
+<h2 class="kc-big kc-h">과제는<br>끝까지</h2>
+<p class="kc-small">학기 중엔 수업마다 100문제 안팎, 방학엔 40문제.<br>다 풀 때까지 남고,<br>풀이를 설명하지 못하면 통과하지 않습니다.</p>
+</section>
+
+<section class="kc-care" data-sec id="care">
+<h2 class="kc-big kc-h2">관리는<br>이렇게 합니다</h2>
+<div class="kc-list"><template data-sc="for" list="{{ care }}" as="c"><div class="kc-item"><h3>{{ c.title }}</h3><p>{{ c.body }}</p><span>{{ c.fact }}</span></div></template></div>
+</section>
+
+<section class="kc-teacher" data-sec id="teacher">
+<figure class="kc-clip kc-photo"><span class="kc-hd" aria-hidden="true"></span><span class="kc-hd" aria-hidden="true"></span><span class="kc-hd" aria-hidden="true"></span><span class="kc-hd" aria-hidden="true"></span><img src="images/teacher.png" alt="김정래 선생님"></figure>
+<div class="kc-teacher-text">
+<h2 class="kc-big kc-h2">김정래</h2>
+<p>8년 동안 고등 수학을 가르쳤습니다. 최근 3년은 가장 큰 반을 맡았고, 수학Ⅱ 수업으로 이름이 알려졌습니다.</p>
 <p>많이 풀게 하는 것만으로는 부족합니다. 어떤 순서로 풀게 할지, 어디서 다시 만나게 할지까지 정해야 실력이 남습니다.</p>
-<a class="kh-link" href="about.html">선생님 소개 →</a>
-</div>
-</div>
-<div class="kp-shots">
-<div class="kp-shot"><span>[수업 사진 · 촬영 예정]</span></div>
-<div class="kp-shot"><span>[오전 클리닉 사진 · 촬영 예정]</span></div>
+<a class="kc-link" href="about.html">선생님 소개 →</a>
 </div>
 </section>
 
-<section class="km">
-<h2>학습 관리는 이렇게 합니다</h2>
-<div class="km-grid">
-<template data-sc="for" list="{{ care }}" as="c"><div class="km-item"><h3>{{ c.title }}</h3><p>{{ c.body }}</p><span class="km-fact">{{ c.fact }}</span></div></template>
-</div>
+<section class="kc-reviews" data-sec id="reviews">
+<h2 class="kc-big kc-h2">수강생 후기</h2>
+<div class="kc-rgrid"><template data-sc="for" list="{{ reviews }}" as="r"><figure><blockquote>{{ r.quote }}</blockquote><figcaption>{{ r.who }}</figcaption></figure></template></div>
 </section>
 
-<section class="kr">
-<div class="kr-in">
-<h2>수강생 후기</h2>
-<div class="kr-grid">
-<template data-sc="for" list="{{ reviews }}" as="r"><figure class="kr-card"><blockquote>{{ r.quote }}</blockquote><figcaption>{{ r.who }}</figcaption></figure></template>
-</div>
-</div>
-</section>
-
-<section class="kn">
-<div class="kn-head"><h2>최근 공지</h2><a class="kh-link" href="notice.html">전체 공지 보기 →</a></div>
-<div class="kn-list">
-<template data-sc="for" list="{{ notices }}" as="n" hint-placeholder-count="3"><a href="notice.html"><span>{{ n.title }}</span><span class="num">{{ n.date }}</span></a></template>
-</div>
+<section class="kc-notice" data-sec id="notice">
+<div class="kc-nhead"><h2 class="kc-big kc-h2">공지</h2><a class="kc-link" href="notice.html">전체 공지 보기 →</a></div>
+<div class="kc-nlist"><template data-sc="for" list="{{ notices }}" as="n"><a href="notice.html"><span>{{ n.title }}</span><span class="num">{{ n.date }}</span></a></template></div>
 </section>
 </main>
 <template data-sc="if" value="{{ auth.modal }}">

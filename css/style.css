@@ -1,7 +1,7 @@
 /*
-  김정래 수학 — 스타일 (2026-12-06 리디자인 2: 청록 캔버스 포스터 (#76ABAE, 포인트 #FF5722))
+  김정래 수학 — 스타일 (2026-12-06 리디자인 2: 파란 캔버스 포스터 (#4856D7, 포인트 #FF5722))
   색: 아래 :root 변수만 바꾸면 사이트 전체에 적용됩니다.
-    frame(바깥 검정 틀) · blue(캔버스 청록 #76ABAE, 위 글자는 on-blue = 짙은 색) · bg(안쪽 밝은 캔버스) · ink(글자)
+    frame(바깥 검정 틀) · blue(캔버스 파랑 #4856D7, 위 글자는 on-blue = 흰색) · bg(안쪽 밝은 캔버스) · ink(글자)
     acc(포인트 주황): 버튼과 선택 표시(모서리 핸들)에만. 주황 위 글자는 on-acc.
   글꼴: 제목 = Archivo 확장체(영문·숫자) + Black Han Sans(한글), 본문 = Inter + Noto Sans KR
   이 파일이나 js 파일을 고치면 모든 html 파일의 ?v= 숫자를 하나 올려 주세요.
@@ -29,14 +29,14 @@
   --line-3: #CCCCC4;
   --line-4: #C2C2BA;
   /* 캔버스 파랑 */
-  --blue: #76ABAE;
-  --blue-deep: #5E9598;
-  --blue-ink: #2F5557;
-  --on-blue: #111A1B;
-  --on-blue-2: rgba(17,26,27,0.78);
-  --on-blue-3: rgba(17,26,27,0.55);
-  --on-blue-line: rgba(17,26,27,0.22);
-  --on-blue-fill: rgba(255,255,255,0.22);
+  --blue: #4856D7;
+  --blue-deep: #3A47BF;
+  --blue-ink: #262F8A;
+  --on-blue: #F7F7F4;
+  --on-blue-2: rgba(247,247,244,0.78);
+  --on-blue-3: rgba(247,247,244,0.55);
+  --on-blue-line: rgba(247,247,244,0.26);
+  --on-blue-fill: rgba(255,255,255,0.1);
   --on-frame: #F5F5F2;
   /* 포인트 */
   --acc: #FF5722;
@@ -201,7 +201,7 @@ body:not(.p-index) main>section:first-child img{background:var(--paper)}
  body:not(.p-index) main>section:first-child h1{font-size:clamp(38px,11vw,52px)!important}
 }
 
-/* ===== 홈(index.html): 청록 캔버스 포스터 (#76ABAE, 포인트 #FF5722) ===== */
+/* ===== 홈(index.html): 파란 캔버스 포스터 (#4856D7, 포인트 #FF5722) ===== */
 html:has(> body.p-index),body.p-index{overflow-x:clip}
 .kc{background:var(--blue);color:var(--on-blue);position:relative;padding:0 clamp(18px,4vw,64px)}
 .kc section{max-width:1280px;margin:0 auto;position:relative}
@@ -209,7 +209,7 @@ html:has(> body.p-index),body.p-index{overflow-x:clip}
 .kc-small{font-size:clamp(17px,1.5vw,21px);line-height:1.45;color:var(--on-blue-2);letter-spacing:-0.02em}
 .kc-mark{position:absolute;font-size:15px;color:var(--on-blue-3)}
 .kc-link{font-size:16px;font-weight:600;color:var(--on-blue)!important}
-.kc-link:hover{color:var(--blue-ink)!important;text-decoration:underline}
+.kc-link:hover{color:var(--on-blue)!important;text-decoration:underline;text-underline-offset:4px}
 .kc-cta{display:inline-flex;align-items:center;background:var(--acc);color:var(--on-acc)!important;font-size:17px;font-weight:700;padding:17px 28px;border-radius:12px;transition:background-color .2s}
 .kc-cta:hover{background:var(--acc-light)}
 .kc-act{display:flex;flex-wrap:wrap;align-items:center;gap:22px}
@@ -217,7 +217,7 @@ html:has(> body.p-index),body.p-index{overflow-x:clip}
 /* 쪽 이동 점 */
 .kc-pager{position:fixed;right:22px;top:50%;transform:translateY(-50%);z-index:30;display:flex;flex-direction:column;gap:4px}
 .kc-pager button{width:20px;height:16px;padding:0;border:0;background:none;outline:none!important;cursor:pointer;position:relative}
-.kc-pager button::after{content:"";position:absolute;left:7px;top:5px;width:6px;height:6px;background:var(--on-blue);opacity:.55;transition:opacity .2s}
+.kc-pager button::after{content:"";position:absolute;left:7px;top:5px;width:6px;height:6px;background:var(--on-blue);opacity:.7;transition:opacity .2s}
 .kc-pager button:hover::after{opacity:1}
 .kc-pager button[aria-current]::after{background:var(--acc);opacity:1;left:6px;top:4px;width:8px;height:8px}
 .kc-pager button:focus-visible{outline:2px solid var(--acc)!important}
@@ -284,7 +284,7 @@ html:has(> body.p-index),body.p-index{overflow-x:clip}
 .kc-nhead{flex:1 1 300px;display:flex;flex-direction:column;gap:16px}
 .kc-nlist{flex:2 1 560px;display:flex;flex-direction:column}
 .kc-nlist a{display:flex;justify-content:space-between;gap:16px;padding:22px 0;border-top:1px solid var(--on-blue-line);color:var(--on-blue);font-size:18px;outline:none!important;transition:color .2s}
-.kc-nlist a:hover{color:var(--blue-ink)}
+.kc-nlist a:hover{text-decoration:underline;text-underline-offset:4px}
 .kc-nlist .num{color:var(--on-blue-2);font-size:15px;flex-shrink:0}
 
 @media (max-width: 900px){

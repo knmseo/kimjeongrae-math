@@ -75,6 +75,7 @@
   --frame-a94: rgba(30,30,31,0.94);
   --acc-a32: rgba(255,87,34,0.32);
   --r-canvas: 32px;
+  --canvas-gap: 12px;
   --f-display: "Archivo", "Black Han Sans", "Noto Sans KR", sans-serif;
 }
 
@@ -110,7 +111,11 @@ li[style*="border-radius: 20px"][style*="background: var(--ink)"]{box-shadow:ins
 
 /* ----- 상단 메뉴 ----- */
 .jn{
-position:sticky;top:0;z-index:40;background:var(--frame-a94);backdrop-filter:saturate(180%) blur(12px);-webkit-backdrop-filter:saturate(180%) blur(12px);border-bottom:0}
+position:sticky;top:0;z-index:40;background:var(--frame);border-bottom:0}
+/* 캔버스의 둥근 윗모서리를 메뉴 바로 아래에 고정: 스크롤해도 둥근 틀이 유지됩니다 */
+.jn::before,.jn::after{content:"";position:absolute;top:100%;width:var(--r-canvas);height:var(--r-canvas);pointer-events:none;z-index:-1}
+.jn::before{left:var(--canvas-gap);background:radial-gradient(circle at 100% 100%,transparent calc(var(--r-canvas) - 0.5px),var(--frame) var(--r-canvas))}
+.jn::after{right:var(--canvas-gap);background:radial-gradient(circle at 0 100%,transparent calc(var(--r-canvas) - 0.5px),var(--frame) var(--r-canvas))}
 .jn-in{max-width:1200px;margin:0 auto;box-sizing:border-box;padding:10px 24px;display:flex;align-items:center;gap:12px}
 .jn-logo{font-family:var(--f-display);font-weight:900;font-synthesis:none;font-size:19px;letter-spacing:0;color:var(--on-frame);margin-right:auto}
 .jn-links{display:flex;align-items:center;gap:2px;font-size:14px}
@@ -181,7 +186,7 @@ position:sticky;top:0;z-index:40;background:var(--frame-a94);backdrop-filter:sat
 
 /* ===== 공통 틀: 검정 바깥 + 둥근 캔버스 ===== */
 html,body{background:var(--frame)}
-main{background:var(--bg);border-radius:var(--r-canvas);margin:0 12px;overflow:clip;color:var(--ink)}
+main{background:var(--bg);border-radius:var(--r-canvas);margin:0 var(--canvas-gap);overflow:clip;color:var(--ink)}
 h1{font-family:var(--f-display)!important;font-weight:900!important;font-synthesis:none;letter-spacing:-0.01em!important;line-height:1.02!important}
 footer{background:var(--frame)!important}
 
@@ -196,7 +201,7 @@ body:not(.p-index) main>section:first-child [style*="color: var(--acc-dark)"]{co
 body:not(.p-index) main>section:first-child [style*="background: var(--panel"] [style*="color: var(--acc-dark)"]{color:var(--acc-dark)!important}
 body:not(.p-index) main>section:first-child img{background:var(--paper)}
 @media (max-width: 900px){
- main{margin:0 6px;border-radius:22px}
+ :root{--canvas-gap:6px;--r-canvas:22px}
  body:not(.p-index) main>section:first-child{padding:44px 18px 36px!important;margin-bottom:32px!important}
  body:not(.p-index) main>section:first-child h1{font-size:clamp(38px,11vw,52px)!important}
 }
@@ -242,7 +247,8 @@ html:has(> body.p-index),body.p-index{overflow-x:clip}
 .kc-clip{position:relative;margin:0;outline:1.5px solid var(--acc)!important;outline-offset:0!important}
 .kc-hd{position:absolute;width:12px;height:12px;background:var(--acc);z-index:2}
 .kc-hd:nth-child(1){left:-7px;top:-7px}.kc-hd:nth-child(2){right:-7px;top:-7px}.kc-hd:nth-child(3){left:-7px;bottom:-7px}.kc-hd:nth-child(4){right:-7px;bottom:-7px}
-.kc-clip-wrap .kc-clip{flex:0 1 440px;min-width:300px;margin-left:-4%;transform:rotate(-1.5deg);z-index:2}
+.kc-clip-wrap .kc-clip{flex:0 1 440px;min-width:300px;margin-left:56px;transform:rotate(-1.5deg);z-index:2}
+.kc-clip-wrap .kc-h{white-space:nowrap;flex:0 0 auto}
 .kc-sheet{background:var(--paper);color:var(--ink);padding:20px 22px 18px}
 .kc-sheet-top{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding-bottom:10px;border-bottom:1.5px solid var(--ink);font-size:14px}
 .kc-sheet-top span{color:var(--mute);font-size:12px}

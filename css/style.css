@@ -214,7 +214,10 @@ html:has(> body.p-index),body.p-index{overflow-x:clip}
 .kc-small{font-size:clamp(17px,1.5vw,21px);line-height:1.45;color:var(--on-blue-2);letter-spacing:-0.02em}
 .kc-link{font-size:16px;font-weight:600;color:var(--on-blue)!important}
 .kc-link:hover{color:var(--on-blue)!important;text-decoration:underline;text-underline-offset:4px}
-.kc-cta{display:inline-flex;align-items:center;background:var(--acc);color:var(--on-acc)!important;font-size:17px;font-weight:700;padding:17px 28px;border-radius:12px;transition:background-color .2s}
+.kc-cta{display:inline-flex;align-items:center;gap:14px;background:var(--acc);color:var(--on-acc)!important;font-size:17px;font-weight:700;padding:17px 28px;border-radius:12px;transition:background-color .2s}
+.kc-hero .kc-cta{font-size:clamp(20px,1.7vw,24px);font-weight:800;letter-spacing:-0.02em;padding:26px 40px;border-radius:16px;box-shadow:0 18px 40px -12px rgba(0,0,0,0.35)}
+.kc-hero .kc-cta::after{content:"→";font-weight:700;transition:transform .2s}
+.kc-hero .kc-cta:hover::after{transform:translateX(3px)}
 .kc-cta:hover{background:var(--acc-light)}
 .kc-act{display:flex;flex-wrap:wrap;align-items:center;gap:22px}
 
@@ -227,7 +230,7 @@ html:has(> body.p-index),body.p-index{overflow-x:clip}
 .kc-pager button:focus-visible{outline:2px solid var(--acc)!important}
 
 /* 히어로 */
-.kc-hero{min-height:min(calc(100vh - 72px),660px);display:flex;flex-direction:column;justify-content:space-between;gap:40px;padding:64px 0 48px;box-sizing:border-box}
+.kc-hero{min-height:calc(100vh - 58px);display:flex;flex-direction:column;justify-content:space-between;gap:56px;padding:88px 0 72px;box-sizing:border-box}
 .kc-hero .kc-big{font-size:clamp(44px,6.4vw,104px);text-indent:38%;line-height:1.04!important}
 .kc-hero-foot{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:28px}
 
@@ -293,7 +296,8 @@ html:has(> body.p-index),body.p-index{overflow-x:clip}
 
 @media (max-width: 900px){
  .kc-pager{display:none}
- .kc-hero{min-height:0;padding:36px 0 36px;gap:28px}
+ .kc-hero{min-height:calc(100svh - 56px);padding:44px 0 40px;gap:32px;box-sizing:border-box}
+ .kc-hero .kc-cta{width:100%;justify-content:center;box-sizing:border-box;padding:22px 24px;font-size:19px}
  .kc-hero .kc-big{font-size:clamp(34px,10vw,48px)!important;text-indent:22%}
  .kc-row{padding:28px 0 32px;gap:14px}
  .kc .kc-row .kc-h{font-size:clamp(48px,15vw,72px)!important}
